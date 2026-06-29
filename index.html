@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>写给爸妈的时光信</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <section id="cover" class="section-full hero">
+    <div class="hero-bg" data-parallax="0.18"></div>
+    <div class="floating-photo photo-a" data-parallax="-0.08"><img src="images/photo2.jpg" alt="家庭照片"></div>
+    <div class="floating-photo photo-b" data-parallax="0.11"><img src="images/photo5.jpg" alt="家庭照片"></div>
+    <div class="floating-photo photo-c" data-parallax="-0.14"><img src="images/photo3.jpg" alt="家庭照片"></div>
+
+    <div class="hero-copy reveal">
+      <span class="ribbon-tag">致爸妈</span>
+      <p class="eyebrow">A TIME LETTER FOR YOU</p>
+      <h1 class="cover-title">写给爸妈的<br>时光信</h1>
+      <p class="cover-subtitle">把藏在日常里的爱，做成一场会发光的回忆展。</p>
+      <div class="hero-actions">
+        <button class="magnetic-btn" data-scroll="#timeline">打开时光轴</button>
+        <button class="magnetic-btn secondary" data-scroll="#gallery">进入照片墙</button>
+      </div>
+    </div>
+
+    <div class="memory-counter reveal">
+      <span class="counter-number" data-count="19">0</span>
+      <span>年陪伴</span>
+      <span class="counter-number" data-count="6">0</span>
+      <span>张瞬间</span>
+    </div>
+    <div class="scroll-hint">向下滑动</div>
+  </section>
+
+  <section id="intro" class="section intro-panel">
+    <p class="intro-text reveal">爸，妈，<br>谢谢你们把普通日子过成了我的底气。</p>
+    <div class="wish-machine reveal">
+      <button class="wish-btn" id="wishBtn">点亮一句祝福</button>
+      <p class="wish-output" id="wishOutput">愿你们健康，平安，被生活温柔以待。</p>
+    </div>
+  </section>
+
+  <section id="timeline" class="section">
+    <div class="section-heading reveal">
+      <p class="eyebrow">TIMELINE</p>
+      <h2>成长的脚步</h2>
+    </div>
+    <div class="timeline-list">
+      <div class="timeline-item" data-detail="那一年，我出生了，从此你们的世界多了一个小尾巴。">
+        <button class="timeline-dot" aria-label="查看 2007"></button>
+        <div class="timeline-content">
+          <span class="timeline-year">2007</span>
+          <p class="timeline-label">出生 <span class="tap-hint">点击展开</span></p>
+          <p class="timeline-detail"></p>
+        </div>
+      </div>
+      <div class="timeline-item" data-detail="第一次上学，你们站在校门口，目送了很久。">
+        <button class="timeline-dot" aria-label="查看 2013"></button>
+        <div class="timeline-content">
+          <span class="timeline-year">2013</span>
+          <p class="timeline-label">第一次上学 <span class="tap-hint">点击展开</span></p>
+          <p class="timeline-detail"></p>
+        </div>
+      </div>
+      <div class="timeline-item" data-detail="我考上了大学，开启了人生新篇章。">
+        <button class="timeline-dot" aria-label="查看 2025"></button>
+        <div class="timeline-content">
+          <span class="timeline-year">2025</span>
+          <p class="timeline-label">考上大学 <span class="tap-hint">点击展开</span></p>
+          <p class="timeline-detail"></p>
+        </div>
+      </div>
+      <div class="timeline-item" data-detail="现在的我，正在学着自己写代码，做了这个网站，送给你们。">
+        <button class="timeline-dot" aria-label="查看 2026"></button>
+        <div class="timeline-content">
+          <span class="timeline-year">2026</span>
+          <p class="timeline-label">做了这个网站 <span class="tap-hint">点击展开</span></p>
+          <p class="timeline-detail"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section gallery-section">
+    <div class="section-heading reveal">
+      <p class="eyebrow">GALLERY</p>
+      <h2>那些瞬间</h2>
+    </div>
+    <div class="photo-wall">
+      <button class="photo-item size-lg" data-caption="那些被偷偷记录下来的幸福。"><span class="tape"></span><img src="images/photo1.jpg" alt="照片1"></button>
+      <button class="photo-item size-sm" data-caption="小小的瞬间，也会闪闪发亮。"><img src="images/photo2.jpg" alt="照片2"></button>
+      <button class="photo-item size-sm" data-caption="一家人在一起，就是最好的风景。"><img src="images/photo3.jpg" alt="照片3"></button>
+      <button class="photo-item size-md" data-caption="走过很多路，家永远在身后。"><img src="images/photo4.jpg" alt="照片4"></button>
+      <button class="photo-item size-md" data-caption="平凡日子里，藏着最浓的爱。"><img src="images/photo5.jpg" alt="照片5"></button>
+      <button class="photo-item size-lg" data-caption="愿以后的每一年，都有新的合照。"><span class="tape"></span><img src="images/photo6.jpg" alt="照片6"></button>
+    </div>
+    <div class="heart-burst" id="heartBurst">
+      <button class="big-heart" aria-label="撒出爱心">❤</button>
+      <p>点一下，把爱撒满屏幕</p>
+    </div>
+  </section>
+
+  <section id="ending" class="section-full ending-scene">
+    <div class="ending-orbit" aria-hidden="true"></div>
+    <p class="ending-text reveal">愿岁月善待你们<br>我永远爱你们</p>
+    <p class="date" id="dateText"></p>
+    <button class="magnetic-btn" data-scroll="#cover">再看一遍</button>
+  </section>
+
+  <div class="lightbox-overlay" id="lightbox" aria-hidden="true">
+    <button class="lightbox-nav prev" id="prevPhoto" aria-label="上一张">‹</button>
+    <figure class="lightbox-frame">
+      <img src="" alt="放大照片" id="lightboxImg">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="nextPhoto" aria-label="下一张">›</button>
+    <button class="lightbox-close" id="closeLightbox" aria-label="关闭">×</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
